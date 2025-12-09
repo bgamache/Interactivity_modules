@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Modules Lab</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">DevHack FY26</p>
+        <h1>Interactivity Modules Lab</h1>
+        <p class="lede">
+          Mount, swap, and poke at lightweight demo modules without wiring a full app.
+          Use this page as a sandbox for quick UX experiments.
+        </p>
+      </div>
+      <div class="hero__actions">
+        <button id="reset-log" class="ghost">Clear Log</button>
+        <button id="unmount-module" class="ghost">Unmount Module</button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <header class="card__header">
+          <div>
+            <p class="eyebrow">Modules</p>
+            <h2>Pick a demo</h2>
+          </div>
+          <div class="pill" id="mounted-status">Nothing mounted</div>
+        </header>
+        <div id="modules-list" class="module-list"></div>
+      </article>
+
+      <article class="card">
+        <header class="card__header">
+          <div>
+            <p class="eyebrow">Playground</p>
+            <h2>Active module</h2>
+          </div>
+          <div class="pill pill--accent" id="module-name">None</div>
+        </header>
+        <div id="module-host" class="module-host">
+          <p class="empty">Select a module to render it here.</p>
+        </div>
+      </article>
+
+      <article class="card card--wide">
+        <header class="card__header">
+          <div>
+            <p class="eyebrow">Events</p>
+            <h2>Interaction log</h2>
+          </div>
+        </header>
+        <ol id="event-log" class="event-log"></ol>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

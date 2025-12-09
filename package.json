@@ -1,0 +1,16 @@
+{
+  "name": "interactivity_modules",
+  "version": "1.0.0",
+  "description": "A tiny HTML/CSS/JS playground for trying out interactive UI snippets without wiring a full app.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "lite-server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
